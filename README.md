@@ -10,3 +10,4 @@ To learn how to:
 - Clone it into VS Code
 - Edit and update a README file 
 - learning git push
+- learning git pull 
